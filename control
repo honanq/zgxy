@@ -1,0 +1,9 @@
+Package: com.honanq.courseskip
+Name: CourseSkip
+Version: 5.0.1
+Architecture: iphoneos-arm64
+Description: 郑轨学苑学时加速（视频按会话时长 / PDF·课件一键满分 v5.0.1）
+Maintainer: honanq
+Author: honanq
+Section: Tweaks
+Depends: mobilesubstrate
